@@ -1,0 +1,400 @@
+semantic_pattern,radix_4words,original_radix,all_original_radixes,frequency,question_types_xml,question_types_csv,example,example_full,example_en,example_question_type,example_xml_question_type,example_xml_possible_answers,example_possible_answers_pretty,answers_en,pattern_total_attempts,pattern_correct_count,pattern_correct_rate,pattern_unique_students,pattern_unique_questions,human_2,human_1,human_3,human_4,human_council
+QUANTI_BIT_PER_RAPPRESENTARE,qual è il minimo,Qual è il minimo numero di bit necessario per rappresentare il numero -16 nella...,Qual è il numero minimo di bit per rappresentare il numero +17 nella rappresentazione in... ||| Qual è il numero minimo di bit per rappresentare il numero +16 nella rappresentazione in... ||| Qual è il numero minimo di bit per rappresentare il numero +32 nella rappresentazione in... ||| Qual è il numero minimo di bit per rappresentare il numero +33 nella rappresentazione in... ||| Qual è il numero minimo di bit per rappresentare 32 nella rappresentazione in modulo e segno?,13,multichoice,multichoice,Qual è il minimo numero di bit necessario per rappresentare il numero -16 nella rappresentazione binaria in complemento a 2?,Qual è il minimo numero di bit necessario per rappresentare il numero -16 nella rappresentazione binaria in complemento a 2?,What is the minimum number of bits needed to represent the number -16 in 2's complement binary representation?,multichoice,multichoice,"[""5"", ""4"", ""6"", ""7""]","5
+4
+6
+7","5
+4
+6
+7",702,311,"0,4534",458,13,Apply,Understand,Apply,Understand,Understand
+VALORE_RESTITUITO_RICORSIVA,qual è valore viene,Quale valore viene restituito dalla seguente funzione ricorsiva invocata con...,Quale valore viene restituito dalla seguente funzione ricorsiva invocata con m=5? #include... ||| Quale valore viene restituito dalla seguente funzione ricorsiva invocata con m=4? int fun(int k) {... ||| Quale valore viene restituito dalla seguente funzione ricorsiva invocata con m=3? int fun(int m) {... ||| Quale valore viene restituito dalla seguente funzione ricorsiva invocata con k=2? int fun(int k) {... ||| Quale valore viene restituito dalla seguente funzione ricorsiva invocata con m=4? int fun(int m) {...,13,multichoice,"multichoice, numerical, shortanswer",Quale valore viene restituito dalla seguente funzione ricorsiva invocata con k=2? int fun(int k) { int res; if (k == 0) res= 2; else res = 2*(fun(k/2)); return res; },Quale valore viene restituito dalla seguente funzione ricorsiva invocata con k=2? int fun(int k) { int res; if (k == 0) res= 2; else res = 2*(fun(k/2)); return res; },What value is returned by the following recursive function called with k=2? int fun(int k) { int res; if (k == 0) res= 2; else res = 2*(fun(k/2)); return res; },multichoice,multichoice,"[""2"", ""4"", ""8"", ""16""]","2
+4
+8
+16","2
+4
+8
+16",569,232,"0,4394",406,13,Apply,Apply,Apply,Apply,Apply
+COMPLESSITÀ_ASINTOTICA,la complessità asintotica dell'algoritmo,La complessità asintotica dell'algoritmo Insertion Sort su un array di \(n\)...,La complessità asintotica dell'algoritmo Bubble Sort su un array di \(n\) elementi nel caso... ||| La complessità asintotica dell'algoritmo Insertion Sort su un array di nn elementi nel caso... ||| La complessità asintotica dell'algoritmo di fusione di due sequenze ordinate di lunghezza n é: ||| La complessità asintotica dell'algoritmo di fusione di due sequenze ordinate di lunghezza n è: ||| La complessità asintotica dell'algoritmo Insertion Sort su un array di 𝑛n elementi nel caso...,10,multichoice,multichoice,La complessità asintotica dell'algoritmo Insertion Sort su un array di \(n\) elementi nel caso migliore è:,La complessità asintotica dell'algoritmo Insertion Sort su un array di \(n\) elementi nel caso migliore è:,The asymptotic complexity of the Insertion Sort algorithm on an array of \(n\) elements in the best case is:,multichoice,multichoice,"[""$$\\Theta(n)$$"", ""$$\\Theta(n^2)$$"", ""$$\\Theta(n \\log n)$$"", ""$$\\Theta(\\log n)$$""]","$$\Theta(n)$$
+$$\Theta(n^2)$$
+$$\Theta(n \log n)$$
+$$\Theta(\log n)$$","$$\Theta(n)$$
+$$\Theta(n^2)$$
+$$\Theta(n \log n)$$
+$$\Theta(\log n)$$",360,110,"0,317",241,10,Remember,Remember,Remember,Remember,Remember
+QUAL_È_COMPLESSITÀ,qual è la complessità,Qual è la complessità temporale tipica degli algoritmi Divide and Conquer che...,Qual è la complessità dell'algoritmo merge sort nel caso peggiore? ||| Qual è la complessità dell'algoritmo merge sort nel caso migliore? ||| Qual è la complessità dell'algoritmo bubble sort nel caso peggiore? ||| Qual è la complessità dell'algoritmo bubble sort nel caso migliore? ||| Qual è la complessità dell'algoritmo insertion sort nel caso migliore?,10,multichoice,multichoice,Qual è la complessità temporale tipica degli algoritmi Divide and Conquer che dividono un problema in due sottoproblemi di taglia n/2 e combinano le soluzioni in tempo O(n)?,Qual è la complessità temporale tipica degli algoritmi Divide and Conquer che dividono un problema in due sottoproblemi di taglia n/2 e combinano le soluzioni in tempo O(n)?,What is the typical time complexity of Divide and Conquer algorithms that divide a problem into two subproblems of size n/2 and combine the solutions in O(n) time?,multichoice,multichoice,"[""O( n )"", ""O( n 2 )"", ""O( n log n )"", ""O( 2n )""]","O( n )
+O( n 2 )
+O( n log n )
+O( 2n )","O(n)
+O( n 2 )
+O( n log n )
+O( 2n )",324,203,"0,6304",230,10,Remember,Remember,Remember,Remember,Remember
+QUAL_È_VALORE_VARIABILE_DOPO_ESECUZIONE,qual è il valore,Qual è il valore della variabile r al termine dell'esecuzione del seguente...,Qual è il valore della variabile r al termine dell'esecuzione del seguente frammento di codice C?... ||| Qual è il valore della variabile p al termine dell'esecuzione del seguente frammento di codice C?... ||| Qual è il valore della variabile p al termine dell'esecuzione del seguente frammento di codice? int... ||| Qual è il valore della variabile n al termine dell'esecuzione del seguente frammento di codice? int... ||| Qual è il valore della variabile t al termine dell'esecuzione del seguente frammento di codice? int...,9,"multichoice, shortanswer","multichoice, shortanswer","Qual è il valore della variabile r al termine dell'esecuzione del seguente frammento di codice C? int array[] = {10, 22, -1, 13}; int* p = &array[1]; int* q = p+1; int r; *q = array[0]+3; r = array[2]...","Qual è il valore della variabile r al termine dell'esecuzione del seguente frammento di codice C? int array[] = {10, 22, -1, 13}; int* p = &array[1]; int* q = p+1; int r; *q = array[0]+3; r = array[2];","What is the value of the variable r after the following C code fragment finishes executing? int array[] = {10, 22, -1, 13}; int* p = &array[1]; int* q = p+1; int r; *q = array[0]+3; r = array[2];",multichoice,multichoice,"[""13"", ""10"", ""-1"", ""22""]","13
+10
+-1
+22","13
+10
+-1
+22",249,122,"0,498",244,9,Apply,Apply,Apply,Apply,Apply
+COSA_STAMPA_ESECUZIONE,cosa stampa l'esecuzione del,Cosa stampa l'esecuzione del seguente programma? #include <stdio.h>void f(int...,"Cosa stampa l'esecuzione del seguente codice? #include <stdio.h>double alfa(int n, int k) {... ||| Cosa stampa l'esecuzione del seguente codice? #include <stdio.h> double alfa(int k, int c) {... ||| Cosa stampa l'esecuzione del seguente codice?#include <stdio.h>void alfa(double b, double a) {... ||| Cosa stampa l'esecuzione del seguente codice?#include <stdio.h>void alfa(double n, double k) {... ||| Cosa stampa l'esecuzione del seguente codice?#include <stdio.h>void alfa(double b, double k) {...",8,multichoice,multichoice,"Cosa stampa l'esecuzione del seguente programma? #include <stdio.h>void f(int a[], int y, int x) { a[0] = a[0] + x; a[1] = a[2]; a[2] = y;}int main() { int x = -1; int y = -3; int array[] = {1,2,3}; f...","Cosa stampa l'esecuzione del seguente programma? #include <stdio.h>void f(int a[], int y, int x) { a[0] = a[0] + x; a[1] = a[2]; a[2] = y;}int main() { int x = -1; int y = -3; int array[] = {1,2,3}; f(array, x, y); printf(""%d, %d, %d\n"", array[0],array[1],array[2]);}","What does running the following program print? #include <stdio.h>void f(int a[], int y, int x) { a[0] = a[0] + x; a[1] = a[2]; a[2] = y;}int main() { int x = -1; int y = -3; int array[] = {1,2,3}; f(array, x, y); printf(""%d, %d, %d\n"", array[0],array[1],array[2]);}",multichoice,multichoice,"[""-2, 3, -1"", ""0, 3, -3"", ""-2, 3, -3"", ""0, 3, -1"", ""1, 2, 3""]","-2, 3, -1
+0, 3, -3
+-2, 3, -3
+0, 3, -1
+1, 2, 3","-2, 3, -1
+0, 3, -3
+-2, 3, -3
+0, 3, -1
+1, 2, 3",320,170,"0,5502",302,8,Apply,Apply,Apply,Understand,Apply
+COSA_VIENE_STAMPATO,cosa viene stampato con,"Cosa viene stampato con l'esecuzione del seguente codice? double alfa(int k,...","Cosa viene stampato con l'esecuzione del seguente frammento di codice? int i=6; int j=1;... ||| Cosa viene stampato con l'esecuzione del seguente frammento di codice? int k=5; int j=0;... ||| Se i e k sono variabili di tipo int, cosa viene stampato con l'esecuzione delle seguenti... ||| Cosa viene stampato con l'esecuzione del seguente codice? double alfa(int c, int d) { printf(""2: c... ||| Cosa viene stampato con l'esecuzione del seguente codice? double alfa(int k, int d) { printf(""2: k...",8,multichoice,multichoice,"Cosa viene stampato con l'esecuzione del seguente codice? double alfa(int k, int d) { printf(""2: k = %d, d = %d\n"",k,d); k = k/3+1; d = 7-d*2; printf(""3: k = %d, d = %d\n"",k,d); return d;} int main() ...","Cosa viene stampato con l'esecuzione del seguente codice? double alfa(int k, int d) { printf(""2: k = %d, d = %d\n"",k,d); k = k/3+1; d = 7-d*2; printf(""3: k = %d, d = %d\n"",k,d); return d;} int main() { double k, d; k = 3; d = 1; printf(""1: k = %.1f, d = %.1f\n"",k,d); d = alfa((int)(k-d/2),(int)(d+2/k))+k; printf(""4: k = %.1f, d = %.1f\n"",k,d);}","What is printed when running the following code? double alpha(int k, int d) { printf(""2: k = %d, d = %d\n"",k,d); k = k/3+1; d = 7-d*2; printf(""3: k = %d, d = %d\n"",k,d); return d;} int main() { double k, d; k = 3; d = 1; printf(""1: k = %.1f, d = %.1f\n"",k,d); d = alpha((int)(k-d/2),(int)(d+2/k))+k; printf(""4: k = %.1f, d = %.1f\n"",k,d);}",multichoice,multichoice,"[""1: k = 3.0, d = 1.0 2: k = 2, d = 1 3: k = 1, d = 5 4: k = 3.0, d = 8.0"", ""1: k = 3.0, d = 1.0 2: k = 2.0, d = 1.0 3: k = 1, d = 5 4: k = 3.0, d = 5.0"", ""1: k = 3.0, d = 1.0 2: k =1, d = 2 3: k = 5, d = 1 4: k = 5.0, d = 3.0"", ""1: k = 3.0, d = 1.0 2: k =2, d = 2 3: k = 5, d = 2 4: k = 5.0, d = 3.0""]","1: k = 3.0, d = 1.0 2: k = 2, d = 1 3: k = 1, d = 5 4: k = 3.0, d = 8.0
+1: k = 3.0, d = 1.0 2: k = 2.0, d = 1.0 3: k = 1, d = 5 4: k = 3.0, d = 5.0
+1: k = 3.0, d = 1.0 2: k =1, d = 2 3: k = 5, d = 1 4: k = 5.0, d = 3.0
+1: k = 3.0, d = 1.0 2: k =2, d = 2 3: k = 5, d = 2 4: k = 5.0, d = 3.0","1: k = 3.0, d = 1.0 2: k = 2, d = 1 3: k = 1, d = 5 4: k = 3.0, d = 8.0
+1: k = 3.0, d = 1.0 2: k = 2.0, d = 1.0 3: k = 1, d = 5 4: k = 3.0, d = 5.0
+1: k = 3.0, d = 1.0 2: k =1, d = 2 3: k = 5, d = 1 4: k = 5.0, d = 3.0
+1: k = 3.0, d = 1.0 2: k =2, d = 2 3: k = 5, d = 2 4: k = 5.0, d = 3.0",326,170,"0,5414",317,8,Apply,Apply,Apply,Apply,Apply
+ARRAY_DOPO_PASSATE_SORT,"dato l'array a=[array], se","Dato l'array A=[8, -6, 2, 13,11, 3], se dopo la terza passata dell'ordinamento...","Dato l'array A=[8, -6, 2, 13,11, 3], se dopo la terza passata dell'ordinamento la sua... ||| Dato l'array A=[6,11,0,3,5,1], se dopo la terza passata dell'ordinamento la sua configurazione è... ||| Dato l'array A=[6,11,0,3,5,1], se dopo la seconda passata dell'ordinamento la sua configurazione è... ||| Dato l'array A=[7,11,0,4,5,1], se dopo la seconda passata dell'ordinamento la sua configurazione è...",8,multichoice,multichoice,"Dato l'array A=[8, -6, 2, 13,11, 3], se dopo la terza passata dell'ordinamento la sua configurazione è A=[-6, 2, 8, 13, 11 3], quale algoritmo di ordinamento si sta usando?","Dato l'array A=[8, -6, 2, 13,11, 3], se dopo la terza passata dell'ordinamento la sua configurazione è A=[-6, 2, 8, 13, 11 3], quale algoritmo di ordinamento si sta usando?","Given the array A=[8, -6, 2, 13,11, 3], if after the third pass of sorting its configuration is A=[-6, 2, 8, 13, 11 3], which sorting algorithm is being used?",multichoice,multichoice,"[""Selection sort"", ""Bubble sort"", ""Insertion sort"", ""Merge sort""]","Selection sort
+Bubble sort
+Insertion sort
+Merge sort","Selection sort
+Bubble sort
+Insertion sort
+Merge sort",294,174,"0,6148",201,8,Analyze,Apply,Apply,Remember,Analyze
+QUANTI_RECORD_ATTIVAZIONE,quanti record di attivazione,Quanti record di attivazione (compreso il record relativo al main e quello...,"Quanti record di attivazione (compreso il record relativo al main e quello relativo a printf)... ||| Quanti record di Attivazione vengono generati dall'invocazione della seguente funzione con m=4? int... ||| Quanti record di attivazione vengono generati dall'esecuzione della seguente funzione, invocata con... ||| Quanti record di Attivazione vengono generati dall'invocazione della seguente funzione con k=5? int... ||| Quanti record di attivazione vengono generati dall'invocazione della seguente funzione con m=3? int...",8,shortanswer,"numerical, shortanswer",Quanti record di attivazione (compreso il record relativo al main e quello relativo a printf) vengono creati dall'esecuzione del seguente codice? int fun(int m) { int res; if (m <= 0) res= 1; else res...,"Quanti record di attivazione (compreso il record relativo al main e quello relativo a printf) vengono creati dall'esecuzione del seguente codice? int fun(int m) { int res; if (m <= 0) res= 1; else res = 2*fun(m-2) + fun(m-1); return res;} int main() { printf(""%d"", fun(4));}","How many activation records (including the main record and the printf record) are created by executing the following code? int fun(int m) { int res; if (m <= 0) res= 1; else res = 2*fun(m-2) + fun(m-1); return res;} int main() { printf(""%d"", fun(4));}",shortanswer,shortanswer,"[""17""]",17,17,209,35,"0,1804",208,8,Apply,Analyze,Apply,Apply,Analyze
+RELAZIONE_COMPLESSITÀ,se una funzione fn,"Se una funzione f(n) è in O(n3) ed in Ω(n), allora è sicuramente in θ(n2).",Se una funzione è O(n2) allora è anche O(n logn). ||| Se una funzione è Ω(n log n) allora è anche Ω(n2). ||| Se una funzione è O(n log n) allora è anche O(n2). ||| Se una funzione f(n) è in O(n3) allora è anche in O(n2). ||| Se una funzione f(n) è in O(n2) allora è anche in O(n3).,8,truefalse,truefalse,"Se una funzione f(n) è in O(n3) ed in Ω(n), allora è sicuramente in θ(n2).","Se una funzione f(n) è in O(n3) ed in Ω(n), allora è sicuramente in θ(n2).","If a function f(n) is in O(n3) and in Ω(n), then it is surely in θ(n2).",truefalse,truefalse,"[""true"", ""false""]","true
+false","true
+false",404,219,"0,553",292,8,Analyze,Understand,Understand,Remember,Analyze
+CONFRONTO_COMPLESSITÀ_MAGGIORE,sia n la dimensione,Sia \(n\) la dimensione dell'input e \(k\) una costante. Quale tra le seguenti...,Sia \(n\) la dimensione dll'input e \(k\) una costante. Quale tra le seguenti complessità... ||| Sia \(n\) la dimensione dell'input e \(k\) una costante. Quale tra le seguenti complessità... ||| Sia nn la dimensione dll'input e kk una costante. Quale tra le seguenti complessità asintotiche è... ||| Sia 𝑛n la dimensione dll'input e 𝑘k una costante. Quale tra le seguenti complessità asintotiche è... ||| Sia 𝑛nn la dimensione dell'input e 𝑘kk una costante. Quale tra le seguenti complessità asintotiche...,7,multichoice,multichoice,Sia \(n\) la dimensione dell'input e \(k\) una costante. Quale tra le seguenti complessità asintotiche è quella maggiore?,Sia \(n\) la dimensione dell'input e \(k\) una costante. Quale tra le seguenti complessità asintotiche è quella maggiore?,Let \(n\) be the input size and \(k\) be a constant. Which of the following asymptotic complexities is the greatest?,multichoice,multichoice,"[""\\(\\Theta(n^{k~log~k})\\)"", ""\\(\\Theta(n^k)\\)"", ""\\(\\Theta({k^n}/k)\\)"", ""\\(\\Theta \\left( \\frac{k^{n~log~n}}{{k^5}} \\right) \\)""]","\(\Theta(n^{k~log~k})\)
+\(\Theta(n^k)\)
+\(\Theta({k^n}/k)\)
+\(\Theta \left( \frac{k^{n~log~n}}{{k^5}} \right) \)","\(\Theta(n^{k~log~k})\)
+\(\Theta(n^k)\)
+\(\Theta({k^n}/k)\)
+\(\Theta \left( \frac{k^{n~log~n}}{{k^5}} \right) \)",51,7,"0,1458",50,7,Analyze,Understand,Understand,Understand,Understand
+COMPLEMENTO_A_2,a qual è intero,A quale intero relativo decimale corrisponde il numero intero relativo binario...,"A quale intero relativo decimale corrisponde il numero intero relativo binario 001110,... ||| A quale intero relativo decimale corrisponde il numero intero relativo binario 101111,... ||| A quale intero relativo decimale corrisponde il numero intero relativo binario 101110,... ||| A quale intero relativo decimale corrisponde il numero intero relativo binario 001010,... ||| A quale intero relativo decimale corrisponde il numero intero relativo binario 101011,...",6,multichoice,multichoice,"A quale intero relativo decimale corrisponde il numero intero relativo binario 001010, rappresentato in complemento a 2 con 6 bit?","A quale intero relativo decimale corrisponde il numero intero relativo binario 001010, rappresentato in complemento a 2 con 6 bit?","What decimal integer corresponds to the binary integer 001010, represented in 2's complement with 6 bits?",multichoice,multichoice,"[""-10"", ""+6"", ""+10"", ""+12""]","-10
++6
++10
++12","-10
++6
++10
++12",360,174,"0,5014",350,6,Apply,Apply,Apply,Remember,Apply
+DEFINIZIONE,cosa significa che un,Cosa significa che un problema è intrattabile?,Che cosa è la memoria centrale? ||| Che cosa e' la memoria centrale? ||| Che cos'è la macchina di Von Neumann? ||| Che cosa è la memoria centrale? Domanda 1 ||| Che cosa e' la Central Processing Unit o CPU?,6,multichoice,multichoice,Cosa significa che un problema è intrattabile?,Cosa significa che un problema è intrattabile?,What does it mean for a problem to be intractable?,multichoice,multichoice,"[""Che il quantitativo di risorse che devono essere impiegate per risolvere il problema è insostenibile"", ""Che la soluzione non può essere calcolata in tempo finito"", ""Che non si può scrivere un algoritmo che risolva il problema"", ""Che il problema è indecidibile""]","Che il quantitativo di risorse che devono essere impiegate per risolvere il problema è insostenibile
+Che la soluzione non può essere calcolata in tempo finito
+Che non si può scrivere un algoritmo che risolva il problema
+Che il problema è indecidibile","That the amount of resources required to solve the problem is unsustainable
+That the solution cannot be computed in finite time
+That an algorithm cannot be written to solve the problem
+That the problem is undecidable",512,390,"0,7677",341,6,Remember,Remember,Remember,Remember,Remember
+ESPRESSIONE_BOOLEANA,l'espressione booleana (!a &&,L'espressione booleana (!a && b) || (a && !b) è falsa se e solo se,L'espressione booleana !(a && b) && (a||b) ||| L'espressione booleana (a && b) || (a && !b) ||| L'espressione booleana (a || b) || (!a || b) ||| L'espressione booleana (a && b) || (!a && b) è falsa solo se ||| L'espressione booleana (!a || b) && (a || !b) è falsa se e solo se,6,multichoice,multichoice,L'espressione booleana (!a && b) || (a && !b) è falsa se e solo se,L'espressione booleana (!a && b) || (a && !b) è falsa se e solo se,The Boolean expression (!a && b) || (a && !b) is false if and only if,multichoice,multichoice,"[""a e b sono entrambe vere o entrambe false"", ""a è vera e b è falsa o viceversa"", ""a è falsa (e b ha qualsiasi valore di verità)"", ""b è falsa (ed a ha qualsiasi valore di verità)""]","a e b sono entrambe vere o entrambe false
+a è vera e b è falsa o viceversa
+a è falsa (e b ha qualsiasi valore di verità)
+b è falsa (ed a ha qualsiasi valore di verità)","a and b are both true or both false
+a is true and b is false, or vice versa
+a is false (and b has any truth value)
+b is false (and a has any truth value)",624,451,"0,7418",423,6,Apply,Analyze,Understand,Understand,Analyze
+sia a=[array] un array,sia a=[array] un array,"Sia A=[8,11,-5,0,5,9] un array di interi. Dopo la seconda passata...","Sia A=[8,11,-5,0,5,9] un array di interi. Dopo la seconda passata dell'algoritmo selection sort,... ||| Sia A=[8,11,-5,0,5,9] un array di interi. Dopo la seconda passata dell'algoritmo bubble sort, gli... ||| Sia A=[7,12,-3,0,4,8] un array di interi. Dopo la seconda passata dell'algoritmo bubble sort, gli... ||| Sia A=[9,11,-5,1,6,10] un array di interi. Dopo la seconda passata dell'algoritmo bubble sort, gli... ||| Sia A=[7,14,-1,4,5,2] un array di interi. Dopo la terza passata dell'algoritmo insertion sort, gli...",6,multichoice,multichoice,"Sia A=[8,11,-5,0,5,9] un array di interi. Dopo la seconda passata dell'algoritmo selection sort, gli elementi dell'array sono nell'ordine:","Sia A=[8,11,-5,0,5,9] un array di interi. Dopo la seconda passata dell'algoritmo selection sort, gli elementi dell'array sono nell'ordine:","Let A=[8,11,-5,0,5,9] be an array of integers. After the second pass of the selection sort algorithm, the array elements are in the following order:",multichoice,multichoice,"[""-5, 0, 5, 8, 9, 11"", ""-5, 8, 11, 0, 5, 9"", ""-5, 0, 8, 11, 5, 9"", ""-5, 0, 5, 9, 8, 11""]","-5, 0, 5, 8, 9, 11
+-5, 8, 11, 0, 5, 9
+-5, 0, 8, 11, 5, 9
+-5, 0, 5, 9, 8, 11","-5, 0, 5, 8, 9, 11
+-5, 8, 11, 0, 5, 9
+-5, 0, 8, 11, 5, 9
+-5, 0, 5, 9, 8, 11",209,180,"0,8654",208,6,Apply,Apply,Apply,Understand,Apply
+QUALI_AFFERMAZIONI_FALSE,considera l'algoritmo rappresentato dal,Considera l'algoritmo rappresentato dal seguente diagramma a blocchi. Quali...,"Quali delle seguenti affermazioni sono false? ||| Considera la seguente istruzione.int* punt = malloc(4*sizeof(int));Quali delle seguenti... ||| Considera la seguente istruzione.int* punt = malloc(2*sizeof(int));Quali delle seguenti... ||| Considera l'algoritmo rappresentato dal seguente diagramma a blocchi. Quali delle seguenti... ||| Relativamente all'algoritmo di fusione di due sequenze ordinate, quali delle seguenti affermazioni...",5,multichoice,multichoice,Considera l'algoritmo rappresentato dal seguente diagramma a blocchi. Quali delle seguenti affermazioni sono false?,Considera l'algoritmo rappresentato dal seguente diagramma a blocchi. Quali delle seguenti affermazioni sono false?,Consider the algorithm represented by the following block diagram. Which of the following statements are false?,multichoice,multichoice,"[""L'algoritmo risolve un problema di verifica universale."", ""L'algoritmo calcola il valore true se e solo se, nella sequenza di input, esiste almeno una tripla di interi consecutivi con almeno due numeri pari."", ""i è la condizione di un'istruzione condizionale."", ""La variabile duePari può cambiare valore al massimo una volta durante l'esecuzione dell'algoritmo.""]","L'algoritmo risolve un problema di verifica universale.
+L'algoritmo calcola il valore true se e solo se, nella sequenza di input, esiste almeno una tripla di interi consecutivi con almeno due numeri pari.
+i è la condizione di un'istruzione condizionale.
+La variabile duePari può cambiare valore al massimo una volta durante l'esecuzione dell'algoritmo.","The algorithm solves a universal verification problem.
+The algorithm calculates the value true if and only if, in the input sequence, there exists at least one triple of consecutive integers with at least two even numbers.
+i is the condition of a conditional statement.
+The variable twoEven can change value a maximum of once during the execution of the algorithm.",636,504,"0,8169",229,5,Understand,Understand,Remember,Remember,Understand
+DOMANDA_PUNTATORI,un puntatore che punta,Un puntatore che punta ad un'area di memoria che non contiene più valori...,"Un puntatore che punta ad un'area di memoria non inizializzata si chiama ||| Un puntatore che punta ad un'area di memoria che non contiene più valori significativi si chiama ||| L'operatore di indirezione & permette di accedere al valore dell'area di memoria puntata da un... ||| Sottrarre 1 ad un puntatore che punta a un elemento di tipo int, permette di ottenere l'indirizzo... ||| Sommare 1 ad un puntatore ad un elemento di tipo int permette di ottenere l'indirizzo memorizzato...",5,"multichoice, truefalse","multichoice, truefalse",Un puntatore che punta ad un'area di memoria che non contiene più valori significativi si chiama,Un puntatore che punta ad un'area di memoria che non contiene più valori significativi si chiama,A pointer that points to an area of ​​memory that no longer contains significant values ​​is called,multichoice,multichoice,"[""Puntatore pendente ( dangling pointer )"", ""Puntatore nullo ( null pointer )"", ""Puntatore selvaggio ( wild pointer )"", ""Puntatore generico ( generic or void pointer )""]","Puntatore pendente ( dangling pointer )
+Puntatore nullo ( null pointer )
+Puntatore selvaggio ( wild pointer )
+Puntatore generico ( generic or void pointer )","Dangling pointer
+Null pointer
+Wild pointer
+Generic or void pointer",229,145,"0,6332",180,5,Remember,Remember,Remember,Remember,Remember
+QUALI_AFFERMAZIONI_VERE,considera l'algoritmo rappresentato dal,Considera l'algoritmo rappresentato dal seguente diagramma a blocchi. Quali...,"Quali delle seguenti affermazioni sono vere? ||| Considera la seguente istruzione.int* punt = malloc(4*sizeof(int));Quali delle seguenti... ||| Considera l'algoritmo rappresentato dal seguente diagramma a blocchi. Quali delle seguenti... ||| Relativamente all'algoritmo di fusione di due sequenze ordinate, quali delle seguenti affermazioni...",4,multichoice,multichoice,Considera l'algoritmo rappresentato dal seguente diagramma a blocchi. Quali delle seguenti affermazioni sono vere?,Considera l'algoritmo rappresentato dal seguente diagramma a blocchi. Quali delle seguenti affermazioni sono vere?,Consider the algorithm represented by the following block diagram. Which of the following statements are true?,multichoice,multichoice,"[""L'algoritmo restituisce true se ogni due elementi distinti della sequenza di input hanno lo stesso valore assoluto"", ""L'algoritmo risolve un problema di verifica esistenziale"", ""Il corpo dell'istruzione ripetitiva la cui condizione è i è un'istruzione di blocco"", ""L'assegnazione valAssoluto=false viene eseguita al più una volta durante una esecuzione dell'algoritmo"", ""Nell'algoritmo sono presenti due istruzioni ripetitive, una annidata dentro l'altra"", ""Nell'algoritmo sono presenti due istruzioni condizionali""]","L'algoritmo restituisce true se ogni due elementi distinti della sequenza di input hanno lo stesso valore assoluto
+L'algoritmo risolve un problema di verifica esistenziale
+Il corpo dell'istruzione ripetitiva la cui condizione è i è un'istruzione di blocco
+L'assegnazione valAssoluto=false viene eseguita al più una volta durante una esecuzione dell'algoritmo
+Nell'algoritmo sono presenti due istruzioni ripetitive, una annidata dentro l'altra
+Nell'algoritmo sono presenti due istruzioni condizionali","The algorithm returns true if every two distinct elements of the input sequence have the same absolute value.
+The algorithm solves an existential verification problem.
+The body of the repetitive statement whose condition is i is a block statement.
+The assignment absoluteValue=false is executed at most once during a single execution of the algorithm.
+The algorithm contains two repetitive statements, one nested within the other.
+The algorithm contains two conditional statements.",623,537,"0,8935",308,4,Understand,Understand,Remember,Remember,Understand
+COSA_STAMPA_PROGRAMMA,cosa stampa il seguente,"Cosa stampa il seguente programma? #include <stdio.h>int main(){int i,n,x; x =...","Cosa stampa il seguente programma? #include <stdio.h>int main(){int i,n,k; k =... ||| Cosa stampa il seguente programma? #include <stdio.h>int main(){int i,n,x; x =... ||| Cosa stampa il seguente frammento di codice:int i, k;k = 8;i = 2;while ( k > 1 || i < 4 ){ k = k -... ||| Cosa stampa il seguente frammento di codice:int j, k;k = 8;j = 2;while ( k > 1 || j < 4 ){ k = k -...",4,,multichoice,"Cosa stampa il seguente programma? #include <stdio.h>int main(){int i,n,x; x = 1;scanf(""%d"",&n);for(i=0; i<n; i++) x = x*(i*2+1); printf(""%d "",x);}","Cosa stampa il seguente programma? #include <stdio.h>int main(){int i,n,x; x = 1;scanf(""%d"",&n);for(i=0; i<n; i++) x = x*(i*2+1); printf(""%d "",x);}","What does the following program print? #include <stdio.h>int main(){int i,n,x; x = 1;scanf(""%d"",&n);for(i=0; i<n; i++) x = x*(i*2+1); printf(""%d "",x);}",multichoice,,,,#VALUE!,271,151,"0,5741",265,4,Apply,Apply,Apply,Understand,Apply
+CONFIGURAZIONE_ARRAY,qual è la configurazione,"Qual è la configurazione dell'array [7, -5, 1, 3, 12, 0] dopo due passate...","Qual è la configurazione dell'array [8, -6, 2, 13, 11,3] dopo tre passate dell'algoritmo di... ||| Qual è la configurazione dell'array [7, -5, 1, 3, 12, 0] dopo due passate dell'algoritmo di... ||| Qual è la configurazione dell'array [8, -4, 2, 5, 13, 1] dopo due passate dell'algoritmo di...",4,multichoice,multichoice,"Qual è la configurazione dell'array [7, -5, 1, 3, 12, 0] dopo due passate dell'algoritmo di ordinamento selection sort?","Qual è la configurazione dell'array [7, -5, 1, 3, 12, 0] dopo due passate dell'algoritmo di ordinamento selection sort?","What is the configuration of the array [7, -5, 1, 3, 12, 0] after two passes of the selection sort algorithm?",multichoice,multichoice,"[""[-5, 0, 1, 3, 12, 7]"", ""[-5, 1, 3 0, 7, 12]"", ""[-5, 1, 7, 3, 12, 0]"", ""[-5, 1, 7, 0, 3, 12]""]","[-5, 0, 1, 3, 12, 7]
+[-5, 1, 3 0, 7, 12]
+[-5, 1, 7, 3, 12, 0]
+[-5, 1, 7, 0, 3, 12]","[-5, 0, 1, 3, 12, 7]
+[-5, 1, 3 0, 7, 12]
+[-5, 1, 7, 3, 12, 0]
+[-5, 1, 7, 0, 3, 12]",282,141,"0,5109",196,4,Apply,Apply,Apply,Apply,Apply
+quanto vale la somma,quanto vale la somma,Quanto vale la somma 1001111+110110 fra numeri naturali in base 2?,Quanto vale la somma 11111+ 11111 fra numeri naturali in base 2? ||| Quanto vale la somma 1101011+10111 fra numeri naturali in base 2? ||| Quanto vale la somma 1001111+110110 fra numeri naturali in base 2? ||| Quanto vale la somma 111011 + 11110 fra numeri naturali in base 2?,4,multichoice,multichoice,Quanto vale la somma 1001111+110110 fra numeri naturali in base 2?,Quanto vale la somma 1001111+110110 fra numeri naturali in base 2?,What is the sum 1001111+110110 of natural numbers in base 2?,multichoice,multichoice,"[""10000101"", ""1111001"", ""1111101"", ""11010101""]","10000101
+1111001
+1111101
+11010101","10000101
+1111001
+1111101
+11010101",343,259,"0,7731",336,4,Apply,Apply,Apply,Understand,Apply
+CONFRONTO_COMPLESSITÀ_MINORE,sia n la dimensione,Sia \(n\) la dimensione dell'input e \(k\) una costante. Quale tra le seguenti...,Sia \(n\) la dimensione dell'input e \(k\) una costante. Quale tra le seguenti complessità... ||| Sia 𝑛nn la dimensione dell'input e 𝑘kk una costante. Quale tra le seguenti complessità asintotiche... ||| Sia 𝑛n la dimensione dell'input e 𝑘k una costante. Quale tra le seguenti complessità asintotiche è... ||| Sia nn la dimensione dell'input e kk una costante. Quale tra le seguenti complessità asintotiche è...,4,multichoice,multichoice,Sia \(n\) la dimensione dell'input e \(k\) una costante. Quale tra le seguenti complessità asintotiche è quella minore?,Sia \(n\) la dimensione dell'input e \(k\) una costante. Quale tra le seguenti complessità asintotiche è quella minore?,Let \(n\) be the input size and \(k\) be a constant. Which of the following asymptotic complexities is the least complex?,multichoice,multichoice,"[""\\(\\Theta(n^{k~log~k})\\)"", ""\\(\\Theta(n^k)\\)"", ""\\(\\Theta({k^n}/k)\\)"", ""\\(\\Theta \\left( \\frac{k^{n~log~n}}{{k^5}} \\right) \\)""]","\(\Theta(n^{k~log~k})\)
+\(\Theta(n^k)\)
+\(\Theta({k^n}/k)\)
+\(\Theta \left( \frac{k^{n~log~n}}{{k^5}} \right) \)","\(\Theta(n^{k~log~k})\)
+\(\Theta(n^k)\)
+\(\Theta({k^n}/k)\)
+\(\Theta \left( \frac{k^{n~log~n}}{{k^5}} \right) \)",27,5,"0,2",27,4,Analyze,Understand,Understand,Understand,Understand
+CONVERSIONE_BASE,il numero intero relativo,Il numero intero relativo binario 101010 rappresentato in complemento a 2 con 6...,"A quale numero intero in base 10 corrisponde il numero binario 10000 rappresentato in modulo e... ||| A quale numero intero in base 10 corrisponde il numero binario 10000 rappresentato in complemento a... ||| Il numero intero relativo binario 101010 rappresentato in complemento a 2 con 6 bit, a quale numero...",3,multichoice,multichoice,"Il numero intero relativo binario 101010 rappresentato in complemento a 2 con 6 bit, a quale numero in base 10 corrisponde?","Il numero intero relativo binario 101010 rappresentato in complemento a 2 con 6 bit, a quale numero in base 10 corrisponde?","The binary integer 101010 represented in 2's complement with 6 bits, what number in base 10 does it correspond to?",multichoice,multichoice,"[""-22"", ""+30"", ""-42"", ""-26""]","-22
++30
+-42
+-26","-22
++30
+-42
+-26",229,96,"0,4324",175,3,Apply,Apply,Apply,Apply,Apply
+i tre puntatori a,i tre puntatori a,I tre puntatori a file di testo inizializzati automaticamente ad ogni...,I tre puntatori a file di testo inizializzati automaticamente ad ogni esecuzione di un programma...,3,truefalse,truefalse,"I tre puntatori a file di testo inizializzati automaticamente ad ogni esecuzione di un programma sono STDREAD, STDWRITE, STDERR.","I tre puntatori a file di testo inizializzati automaticamente ad ogni esecuzione di un programma sono STDREAD, STDWRITE, STDERR.","The three text file pointers that are automatically initialized each time a program is run are STDREAD, STDWRITE, STDERR.",truefalse,truefalse,"[""true"", ""false""]","true
+false","true
+false",142,111,"0,7872",141,3,Remember,Remember,Remember,Remember,Remember
+HEAP_E_STACK,lo heap e lo,Lo heap e lo stack sono aree di memoria di massa.,Lo heap e lo stack sono aree di mmoria di massa. ||| Lo heap e lo stack sono aree di memoria centrale ||| Lo heap e lo stack sono aree di memoria di massa.,3,truefalse,truefalse,Lo heap e lo stack sono aree di memoria di massa.,Lo heap e lo stack sono aree di memoria di massa.,The heap and the stack are areas of mass memory.,truefalse,truefalse,"[""true"", ""false""]","true
+false","true
+false",92,77,"0,8462",91,3,Remember,Remember,Remember,Remember,Remember
+siano float a =,siano float a =,Siano float a = 4.0; float b = 2.5; int c = 3; Qual è il valore...,Siano float a = 4.7;int b = 2;int c = 3; Qual è il valore dell'espressione (a-b)/c*(int)a*b ? ||| Siano float a = 4.5;int b = 1;int c = 2; Qual è il valore dell'espressione (a-b)/c*(int)a*b ? ||| Siano float a = 4.0; float b = 2.5; int c = 3; Qual è il valore dell'espressione (int)(a*b)/c+b?,3,multichoice,multichoice,Siano float a = 4.0; float b = 2.5; int c = 3; Qual è il valore dell'espressione (int)(a*b)/c+b?,Siano float a = 4.0; float b = 2.5; int c = 3; Qual è il valore dell'espressione (int)(a*b)/c+b?,Let float a = 4.0; float b = 2.5; int c = 3; What is the value of the expression (int)(a*b)/c+b?,multichoice,multichoice,"[""5.5"", ""1.8"", ""5.8"", ""13.3""]","5.5
+1.8
+5.8
+13.3","5.5
+1.8
+5.8
+13.3",137,54,"0,403",136,3,Analyze,Apply,Apply,Apply,Apply
+a quanto è uguale,a quanto è uguale,A quanto è uguale 1001001-10011?,A quanto è uguale 100101-11000? ||| A quanto è uguale 1001001-10011?,2,multichoice,multichoice,A quanto è uguale 1001001-10011?,A quanto è uguale 1001001-10011?,What is 1001001-10011 equal to?,multichoice,multichoice,"[""110110"", ""100110"", ""1110110"", ""110100""]","110110
+100110
+1110110
+110100","110110
+100110
+1110110
+110100",78,53,"0,6974",77,2,Apply,Apply,Apply,Apply,Apply
+cosa calcola il seguente,cosa calcola il seguente,"Cosa calcola il seguente programma? #include <stdio.h>int main(){int i,n,x; x =...","Cosa calcola il seguente programma? #include <stdio.h>int main(){int i,n,x; x =... ||| Cosa calcola il seguente programma? #include <stdio.h>int main(){int j,n,x; x =...",2,,multichoice,"Cosa calcola il seguente programma? #include <stdio.h>int main(){int i,n,x; x = 1;scanf(""%d"",&n);for(i=1; i<=n; i++) x = x*i*2; printf(""%d "",x);}","Cosa calcola il seguente programma? #include <stdio.h>int main(){int i,n,x; x = 1;scanf(""%d"",&n);for(i=1; i<=n; i++) x = x*i*2; printf(""%d "",x);}","What does the following program calculate? #include <stdio.h>int main(){int i,n,x; x = 1;scanf(""%d"",&n);for(i=1; i<=n; i++) x = x*i*2; printf(""%d "",x);}",multichoice,,,,,173,122,"0,7093",171,2,Analyze,Apply,Understand,Apply,Analyze
+COSTO_ASINTOTICO,il costo asintotico o(log3n),Il costo asintotico O(log3n) è maggiore di O(log2n) .,Il costo asintotico O(log2n) è maggiore di O(log3n). ||| Il costo asintotico O(log3n) è maggiore di O(log2n) .,2,,truefalse,Il costo asintotico O(log3n) è maggiore di O(log2n) .,Il costo asintotico O(log3n) è maggiore di O(log2n) .,The asymptotic cost O(log3n) is greater than O(log2n).,truefalse,,,,,39,27,"0,6923",39,2,Analyze,Remember,Understand,Analyze,Understand
+il gestore della memoria,il gestore della memoria,Il gestore della memoria del sistema operativo è responsabile:,Il gestore della memoria del sistema operativo è responsabile: ||| Il gestore della memoria gestisce l'allocazione di dati e programmi sulla memoria secondaria,2,"multichoice, truefalse","multichoice, truefalse",Il gestore della memoria del sistema operativo è responsabile:,Il gestore della memoria del sistema operativo è responsabile:,The operating system's memory manager is responsible for:,multichoice,multichoice,"[""Della gestione dei dati nella memoria centrale"", ""Della gestione del processore"", ""Della gestione delle periferiche"", ""Della gestione dei dati nelle memorie secondarie""]","Della gestione dei dati nella memoria centrale
+Della gestione del processore
+Della gestione delle periferiche
+Della gestione dei dati nelle memorie secondarie","Data Management in Main Memory
+Processor Management
+Peripheral Device Management
+Data Management in Secondary Memory",336,199,"0,6067",275,2,Remember,Remember,Remember,Remember,Remember
+la porzione di memoria,la porzione di memoria,La porzione di memoria centrale in cui viene allocata memoria per i Record di...,La porzione di memoria centrale in cui viene allocata memoria per i Record di Attivazione si chiama...,2,truefalse,truefalse,La porzione di memoria centrale in cui viene allocata memoria per i Record di Attivazione si chiama Stack.,La porzione di memoria centrale in cui viene allocata memoria per i Record di Attivazione si chiama Stack.,The portion of main memory where memory is allocated for Activation Records is called the Stack.,truefalse,truefalse,"[""true"", ""false""]","true
+false","true
+false",68,53,"0,7794",68,2,Remember,Remember,Remember,Remember,Remember
+qual è tra le,qual è tra le,Quale tra le seguenti attività svolge la Central Process Unit?,Quale tra le seguenti attività svolge la Random Access Memory? ||| Quale tra le seguenti attività svolge la Central Process Unit?,2,multichoice,multichoice,Quale tra le seguenti attività svolge la Central Process Unit?,Quale tra le seguenti attività svolge la Central Process Unit?,Which of the following activities does the Central Process Unit perform?,multichoice,multichoice,"[""La gestione della memoria centrale"", ""La gestione dei processi di input/output"", ""Il controllo dell'esecuzione dei programmi"", ""La gestione della memoria cache""]","La gestione della memoria centrale
+La gestione dei processi di input/output
+Il controllo dell'esecuzione dei programmi
+La gestione della memoria cache","Main memory management
+Input/output process management
+Program execution control
+Cache memory management",174,119,"0,6879",167,2,Understand,Remember,Remember,Remember,Remember
+qual è unita' della,qual è unita' della,Quale unita' della macchina di Von Neumann esegue le istruzioni?,Quale unita' della macchina di Von Neumann esegue le istruzioni? ||| Quale unita' della macchina di Von Neumann contiene dati e programmi?,2,multichoice,multichoice,Quale unita' della macchina di Von Neumann esegue le istruzioni?,Quale unita' della macchina di Von Neumann esegue le istruzioni?,Which unit of the von Neumann machine executes the instructions?,multichoice,multichoice,"[""Memoria centrale"", ""Processore"", ""Memoria Secondaria"", ""Interfacce di I/O"", ""Bus""]","Memoria centrale
+Processore
+Memoria Secondaria
+Interfacce di I/O
+Bus","Main Memory
+Processor
+Secondary Memory
+I/O Interfaces
+Bus",209,170,"0,8374",169,2,Remember,Remember,Remember,Remember,Remember
+quali sono i valori,quali sono i valori,"Quali sono i valori corretti di i ed c al termine del seguente ciclo? int i,c;c...","Quali sono i valori corretti di i ed c al termine del seguente ciclo? int i,c;c = 10;i = 6;while (i... ||| Quali sono i valori corretti di i ed c al termine del seguente ciclo? int k,c;c = 10;k = 6;while (k...",2,,multichoice,"Quali sono i valori corretti di i ed c al termine del seguente ciclo? int i,c;c = 10;i = 6;while (i > 5 || c < 10){ c = c + 2; i = i - 1;}printf(""%d,%d"",i,c);","Quali sono i valori corretti di i ed c al termine del seguente ciclo? int i,c;c = 10;i = 6;while (i > 5 || c < 10){ c = c + 2; i = i - 1;}printf(""%d,%d"",i,c);","What are the correct values ​​of i and c at the end of the following loop? int i,c;c = 10;i = 6;while (i > 5 || c < 10){ c = c + 2; i = i - 1;}printf(""%d,%d"",i,c);",multichoice,,,,,72,50,"0,6944",71,2,Apply,Apply,Apply,Apply,Apply
+quando una lista doppia,quando una lista doppia,Quando una lista doppia con sentinella è vuota i campi prev e next della...,Quando una lista doppia con sentinella è vuota i campi prev e next della sentinella puntano... ||| Quando una lista doppia con sentinella è vuota i campi prev e next della sentinella puntano a NULL.,2,,truefalse,Quando una lista doppia con sentinella è vuota i campi prev e next della sentinella puntano all'indirizzo della sentinella stessa.,Quando una lista doppia con sentinella è vuota i campi prev e next della sentinella puntano all'indirizzo della sentinella stessa.,"When a double list with a sentinel is empty, the sentinel's prev and next fields point to the sentinel's address.",truefalse,,,,,88,45,"0,5294",85,2,Understand,Understand,Remember,Understand,Understand
+relativamente agli algoritmi di,relativamente agli algoritmi di,"Relativamente agli algoritmi di ricerca sequenziale e ricerca binaria, quali...","Relativamente agli algoritmi di ricerca sequenziale e ricerca binaria, quali delle affermazioni...",2,multichoice,multichoice,"Relativamente agli algoritmi di ricerca sequenziale e ricerca binaria, quali delle affermazioni sono false?","Relativamente agli algoritmi di ricerca sequenziale e ricerca binaria, quali delle affermazioni sono false?","Regarding sequential search and binary search algorithms, which of the following statements are false?",multichoice,multichoice,"[""L'algoritmo di ricerca binaria è sempre più efficiente dell'algoritmo di ricerca sequenziale."", ""L'algoritmo di ricerca sequenziale è sempre più efficiente dell'algoritmo di ricerca binaria."", ""La complessità asintotica di caso peggiore della ricerca binaria è più bassa di quella della ricerca sequenziale."", ""La ricerca sequenziale si può applicare a una sequenza non ordinata di elementi.""]","L'algoritmo di ricerca binaria è sempre più efficiente dell'algoritmo di ricerca sequenziale.
+L'algoritmo di ricerca sequenziale è sempre più efficiente dell'algoritmo di ricerca binaria.
+La complessità asintotica di caso peggiore della ricerca binaria è più bassa di quella della ricerca sequenziale.
+La ricerca sequenziale si può applicare a una sequenza non ordinata di elementi.","The binary search algorithm is always more efficient than the sequential search algorithm.
+The sequential search algorithm is always more efficient than the binary search algorithm.
+The worst-case asymptotic complexity of binary search is lower than that of sequential search.
+Sequential search can be applied to an unordered sequence of elements.",70,63,"0,9",70,2,Understand,Remember,Remember,Remember,Remember
+RELATIVAMENTE_ALGORITMO,relativamente all'algoritmo di ricerca,Relativamente all'algoritmo di ricerca binaria di un elemento k all'interno di...,"Relativamente all'algoritmo di ricerca binaria di un elemento k all'interno di una sequenza di n... ||| Relativamente all'algoritmo di fusione di due array ordinati, a di dimensione k e b di dimensione...",2,multichoice,multichoice,"Relativamente all'algoritmo di ricerca binaria di un elemento k all'interno di una sequenza di n elementi, una sola delle seguenti affermazioni è vera. Indicare quale.","Relativamente all'algoritmo di ricerca binaria di un elemento k all'interno di una sequenza di n elementi, una sola delle seguenti affermazioni è vera. Indicare quale.","Regarding the binary search algorithm for an element k within a sequence of n elements, only one of the following statements is true. Indicate which one.",multichoice,multichoice,"[""La complessià asintotica dell'algoritmo di ricerca binaria è $$\\Theta(n \\log n)$$."", ""Se l'elemento $$k$$ non è presente nella sequenza l'algoritmo può non terminare."", ""La correttezza dell'algoritmo è garantita solo se la sequenza di elementi è ordinata."", ""Gli elementi della sequenza devono essere in numero dispari, in modo tale da poter determinare un elemento centrale.""]","La complessià asintotica dell'algoritmo di ricerca binaria è $$\Theta(n \log n)$$.
+Se l'elemento $$k$$ non è presente nella sequenza l'algoritmo può non terminare.
+La correttezza dell'algoritmo è garantita solo se la sequenza di elementi è ordinata.
+Gli elementi della sequenza devono essere in numero dispari, in modo tale da poter determinare un elemento centrale.","The asymptotic complexity of the binary search algorithm is $$\Theta(n \log n)$$.
+If element $$k$$ is not present in the sequence, the algorithm may not terminate.
+The algorithm is guaranteed to be correct only if the sequence of elements is sorted.
+The elements of the sequence must be odd in number, so that a central element can be determined.",78,22,"0,3056",77,2,Understand,Remember,Remember,Remember,Remember
+siano float VAR=X.4; float,siano float VAR=X.4; float,Siano float n = 6.4; float k = 3; int h=2; Qual è il valore dell'espressione...,Siano float n = 8.4; float k = 4; int h=2; Qual è il valore dell'espressione (int)n*k-n/h ? ||| Siano float n = 6.4; float k = 3; int h=2; Qual è il valore dell'espressione (int)n*k-n/h ?,2,multichoice,multichoice,Siano float n = 6.4; float k = 3; int h=2; Qual è il valore dell'espressione (int)n*k-n/h ?,Siano float n = 6.4; float k = 3; int h=2; Qual è il valore dell'espressione (int)n*k-n/h ?,Let float n = 6.4; float k = 3; int h=2; What is the value of the expression (int)n*k-n/h?,multichoice,multichoice,"[""14.8"", ""15.8"", ""0"", ""16.2""]","14.8
+15.8
+0
+16.2","14.8
+15.8
+0
+16.2",97,41,"0,4409",97,2,Analyze,Apply,Apply,Apply,Apply
+STRATEGIA_ALGORITMO,su qual è strategia,Su quale strategia algoritmica si basa l'algoritmo di ordinamento merge sort?,Su quale strategia si basa l'algoritmo di ordinamento bubble sort? ||| Su quale strategia algoritmica si basa l'algoritmo di ordinamento merge sort?,2,multichoice,multichoice,Su quale strategia algoritmica si basa l'algoritmo di ordinamento merge sort?,Su quale strategia algoritmica si basa l'algoritmo di ordinamento merge sort?,What algorithmic strategy is the merge sort algorithm based on?,multichoice,multichoice,"[""Ricorsione e unione di soluzioni di sottoproblemi."", ""Confronto e scambio di elementi adiacenti."", ""Ricerca del valore massimo o minimo."", ""Inserimento di un elemento in un insieme parzialmente ordinato.""]","Ricorsione e unione di soluzioni di sottoproblemi.
+Confronto e scambio di elementi adiacenti.
+Ricerca del valore massimo o minimo.
+Inserimento di un elemento in un insieme parzialmente ordinato.","Recursion and union of subproblem solutions.
+Comparison and exchange of adjacent elements.
+Finding the maximum or minimum value.
+Inserting an element into a partially ordered set.",198,141,"0,7268",158,2,Remember,Remember,Remember,Remember,Remember
+una funzione è corretta,una funzione è corretta,Una funzione è corretta se esiste un insieme di dati di ingresso che soddisfa...,"Una funzione è corretta se per ogni insieme di dati di ingresso che soddisfano le pre-condizioni,... ||| Una funzione è corretta se esiste un insieme di dati di ingresso che soddisfa le pre-condizioni e...",2,truefalse,truefalse,Una funzione è corretta se esiste un insieme di dati di ingresso che soddisfa le pre-condizioni e per cui l'esecuzione della funzione termina restituendo un valore di uscita che soddisfa la post-condi...,Una funzione è corretta se esiste un insieme di dati di ingresso che soddisfa le pre-condizioni e per cui l'esecuzione della funzione termina restituendo un valore di uscita che soddisfa la post-condizione.,A function is valid if there is a set of input data that satisfies the preconditions and for which the function execution terminates by returning an output value that satisfies the postcondition.,truefalse,truefalse,"[""true"", ""false""]","true
+false","true
+false",343,180,"0,5294",336,2,Remember,Understand,Understand,Remember,Understand
+considerando l’inserimento ordinato in,considerando l’inserimento ordinato in,"Considerando l’inserimento ordinato in una lista doppia, quale condizione si...","Considerando l’inserimento ordinato in una lista doppia, quale condizione si deve verificare per...",1,,multichoice,"Considerando l’inserimento ordinato in una lista doppia, quale condizione si deve verificare per fermare la scansione dei nodi?","Considerando l’inserimento ordinato in una lista doppia, quale condizione si deve verificare per fermare la scansione dei nodi?","Considering sorted insertion into a double list, what condition must be met to stop the node scanning?",multichoice,,,,,18,10,"0,5556",18,1,Remember,Understand,Understand,Understand,Understand
+"eseguendo una funzione ricorsiva,","eseguendo una funzione ricorsiva,","Eseguendo una funzione ricorsiva, viene creato in memoria un solo record di...","Eseguendo una funzione ricorsiva, viene creato in memoria un solo record di attivazione relativo a...",1,truefalse,truefalse,"Eseguendo una funzione ricorsiva, viene creato in memoria un solo record di attivazione relativo a tutte le invocazioni della funzione, perché la funzione richiamata è sempre la stessa.","Eseguendo una funzione ricorsiva, viene creato in memoria un solo record di attivazione relativo a tutte le invocazioni della funzione, perché la funzione richiamata è sempre la stessa.","When executing a recursive function, only one activation record is created in memory for all invocations of the function, because the function called is always the same.",truefalse,truefalse,"[""true"", ""false""]","true
+false","true
+false",50,45,"0,9",50,1,Understand,Understand,Remember,Remember,Understand
+il costo dell'algoritmo di,il costo dell'algoritmo di,Il costo dell'algoritmo di ricerca binaria è lineare.,Il costo dell'algoritmo di ricerca binaria è lineare.,1,truefalse,truefalse,Il costo dell'algoritmo di ricerca binaria è lineare.,Il costo dell'algoritmo di ricerca binaria è lineare.,The cost of the binary search algorithm is linear.,truefalse,truefalse,"[""true"", ""false""]","true
+false","true
+false",16,10,"0,625",16,1,Remember,Remember,Remember,Understand,Remember
+il file system del,il file system del,Il file system del sistema operativo è responsabile:,Il file system del sistema operativo è responsabile:,1,multichoice,multichoice,Il file system del sistema operativo è responsabile:,Il file system del sistema operativo è responsabile:,The operating system file system is responsible for:,multichoice,multichoice,"[""Della gestione dei dati nelle memorie secondarie"", ""Della gestione del processore"", ""Della gestione delle periferiche"", ""Della gestione dei dati nella memoria centrale""]","Della gestione dei dati nelle memorie secondarie
+Della gestione del processore
+Della gestione delle periferiche
+Della gestione dei dati nella memoria centrale","Data Management in Secondary Memories
+Processor Management
+Peripheral Device Management
+Data Management in Main Memory",238,150,"0,6356",221,1,Understand,Remember,Remember,Remember,Remember
+il gestore dei file,il gestore dei file,Il gestore dei file gestisce l'organizzazione dei dati in memoria centrale,Il gestore dei file gestisce l'organizzazione dei dati in memoria centrale,1,truefalse,truefalse,Il gestore dei file gestisce l'organizzazione dei dati in memoria centrale,Il gestore dei file gestisce l'organizzazione dei dati in memoria centrale,The file manager manages the organization of data in main memory.,truefalse,truefalse,"[""true"", ""false""]","true
+false","true
+false",100,61,"0,6421",85,1,Remember,Remember,Remember,Remember,Remember
+il nucleo del sistema,il nucleo del sistema,Il nucleo del sistema operativo è responsabile:,Il nucleo del sistema operativo è responsabile:,1,multichoice,multichoice,Il nucleo del sistema operativo è responsabile:,Il nucleo del sistema operativo è responsabile:,The core of the operating system is responsible for:,multichoice,multichoice,"[""Della gestione del processore"", ""Della gestione dei dati nella memoria centrale"", ""Della gestione dei dati nelle memorie secondarie"", ""Della gestione delle periferiche""]","Della gestione del processore
+Della gestione dei dati nella memoria centrale
+Della gestione dei dati nelle memorie secondarie
+Della gestione delle periferiche","Processor Management
+Data Management in Main Memory
+Data Management in Secondary Memory
+Peripheral Device Management",28,13,"0,52",27,1,Remember,Remember,Remember,Remember,Remember
+il numero decimale -14,il numero decimale -14,Il numero decimale -14 a quale numero binario corrisponde nella...,Il numero decimale -14 a quale numero binario corrisponde nella rappresentazione degli interi...,1,multichoice,multichoice,Il numero decimale -14 a quale numero binario corrisponde nella rappresentazione degli interi relativi in modulo e segno con 5 bit?,Il numero decimale -14 a quale numero binario corrisponde nella rappresentazione degli interi relativi in modulo e segno con 5 bit?,The decimal number -14 corresponds to what binary number in the 5-bit representation of relative integers in modulus and sign?,multichoice,multichoice,"[""11010"", ""10010"", ""10001"", ""11110""]","11010
+10010
+10001
+11110","11010
+10010
+10001
+11110",88,47,"0,5341",77,1,Apply,Understand,Apply,Apply,Apply
+in qual è scenario,in qual è scenario,In quale scenario l’uso di una lista doppia è preferibile rispetto a una lista...,In quale scenario l’uso di una lista doppia è preferibile rispetto a una lista semplice?,1,,multichoice,In quale scenario l’uso di una lista doppia è preferibile rispetto a una lista semplice?,In quale scenario l’uso di una lista doppia è preferibile rispetto a una lista semplice?,In which scenario is using a double list preferable to a single list?,multichoice,,,,,16,15,"0,9375",16,1,Remember,Analyze,Understand,Understand,Analyze
+in una funzione ricorsiva,in una funzione ricorsiva,In una funzione ricorsiva il passo base può anche non essere presente in modo...,In una funzione ricorsiva il passo base può anche non essere presente in modo esplicito.,1,truefalse,truefalse,In una funzione ricorsiva il passo base può anche non essere presente in modo esplicito.,In una funzione ricorsiva il passo base può anche non essere presente in modo esplicito.,In a recursive function the basic step may not even be explicitly present.,truefalse,truefalse,"[""true"", ""false""]","true
+false","true
+false",28,9,"0,3333",27,1,Understand,Understand,Understand,Remember,Understand
+l'hardware riguarda:,l'hardware riguarda:,L'Hardware riguarda:,L'Hardware riguarda:,1,multichoice,multichoice,L'Hardware riguarda:,L'Hardware riguarda:,Hardware concerns:,multichoice,multichoice,"[""La struttura fisica di un calcolatore"", ""I dati contenuti nella memoria centrale"", ""L'insieme dei programmi di un computer"", ""L'insieme delle istruzioni di un programma""]","La struttura fisica di un calcolatore
+I dati contenuti nella memoria centrale
+L'insieme dei programmi di un computer
+L'insieme delle istruzioni di un programma","The physical structure of a computer
+The data contained in main memory
+The set of computer programs
+The set of instructions in a program",74,69,"0,9452",74,1,Understand,Remember,Remember,Remember,Remember
+l'operatore di indirezione *,l'operatore di indirezione *,L'operatore di indirezione * permette di accedere all'indirizzo dell'area di...,L'operatore di indirezione * permette di accedere all'indirizzo dell'area di memoria puntata.,1,truefalse,truefalse,L'operatore di indirezione * permette di accedere all'indirizzo dell'area di memoria puntata.,L'operatore di indirezione * permette di accedere all'indirizzo dell'area di memoria puntata.,The indirection operator * allows you to access the address of the pointed memory area.,truefalse,truefalse,"[""true"", ""false""]","true
+false","true
+false",105,38,"0,3654",104,1,Remember,Remember,Remember,Remember,Remember
+l'operatore struct permette di,l'operatore struct permette di,L'operatore struct permette di introdurre nuovi tipi nel linguaggio C.,L'operatore struct permette di introdurre nuovi tipi nel linguaggio C.,1,truefalse,truefalse,L'operatore struct permette di introdurre nuovi tipi nel linguaggio C.,L'operatore struct permette di introdurre nuovi tipi nel linguaggio C.,The struct operator allows you to introduce new types into the C language.,truefalse,truefalse,"[""true"", ""false""]","true
+false","true
+false",28,23,"0,8519",27,1,Understand,Remember,Remember,Remember,Remember
+la programmazione strutturata è,la programmazione strutturata è,La programmazione strutturata è usata per,La programmazione strutturata è usata per,1,multichoice,multichoice,La programmazione strutturata è usata per,La programmazione strutturata è usata per,Structured programming is used for,multichoice,multichoice,"[""migliorare i tempi di calcolo di un programma"", ""evitare di scrivere sottoprogrammi"", ""migliorare la riusabilità e la manutenibilità di un programma"", ""evitare di scrivere i commenti in un programma""]","migliorare i tempi di calcolo di un programma
+evitare di scrivere sottoprogrammi
+migliorare la riusabilità e la manutenibilità di un programma
+evitare di scrivere i commenti in un programma","Improve program execution times
+Avoid writing subprograms
+Improve program reusability and maintainability
+Avoid writing comments in a program",97,83,"0,8737",97,1,Remember,Remember,Remember,Remember,Remember
+lo heap è un'area,lo heap è un'area,Lo heap è un'area di memoria che contiene lo stack,Lo heap è un'area di memoria che contiene lo stack,1,truefalse,truefalse,Lo heap è un'area di memoria che contiene lo stack,Lo heap è un'area di memoria che contiene lo stack,The heap is an area of ​​memory that contains the stack.,truefalse,truefalse,"[""true"", ""false""]","true
+false","true
+false",50,48,"0,96",50,1,Remember,Remember,Remember,Remember,Remember
+modificando il valore di,modificando il valore di,"Modificando il valore di una variabile locale di una funzione ricorsiva, il...","Modificando il valore di una variabile locale di una funzione ricorsiva, il valore di quella...",1,truefalse,truefalse,"Modificando il valore di una variabile locale di una funzione ricorsiva, il valore di quella variabile viene modificato per tutte le invocazioni di quella funzione ricorsiva","Modificando il valore di una variabile locale di una funzione ricorsiva, il valore di quella variabile viene modificato per tutte le invocazioni di quella funzione ricorsiva","By changing the value of a local variable of a recursive function, the value of that variable is changed for all invocations of that recursive function.",truefalse,truefalse,"[""true"", ""false""]","true
+false","true
+false",50,25,"0,5102",50,1,Understand,Understand,Remember,Understand,Understand
+nel caso dell'esecuzione di,nel caso dell'esecuzione di,"Nel caso dell'esecuzione di una funzione ricorsiva, viene creato in memoria un...","Nel caso dell'esecuzione di una funzione ricorsiva, viene creato in memoria un solo record di...",1,truefalse,truefalse,"Nel caso dell'esecuzione di una funzione ricorsiva, viene creato in memoria un solo record di attivazione relativo a tutte le invocazioni della funzione, perché la funzione richiamata è sempre la stes...","Nel caso dell'esecuzione di una funzione ricorsiva, viene creato in memoria un solo record di attivazione relativo a tutte le invocazioni della funzione, perché la funzione richiamata è sempre la stessa.","When executing a recursive function, only one activation record is created in memory for all invocations of the function, because the function called is always the same.",truefalse,truefalse,"[""true"", ""false""]","true
+false","true
+false",27,9,"0,3462",27,1,Understand,Understand,Understand,Remember,Understand
+nel linguaggio c le,nel linguaggio c le,Nel linguaggio C le strutture sono tipi derivati.,Nel linguaggio C le strutture sono tipi derivati.,1,truefalse,truefalse,Nel linguaggio C le strutture sono tipi derivati.,Nel linguaggio C le strutture sono tipi derivati.,"In the C language, structures are derived types.",truefalse,truefalse,"[""true"", ""false""]","true
+false","true
+false",27,19,"0,7308",27,1,Remember,Remember,Remember,Remember,Remember
+per ottenere l'indirizzo di,per ottenere l'indirizzo di,Per ottenere l'indirizzo di memoria di una variabile si usa l'operatore '&'...,"Per ottenere l'indirizzo di memoria di una variabile si usa l'operatore '&' (detto ""ampersand"" o ""e...",1,truefalse,truefalse,"Per ottenere l'indirizzo di memoria di una variabile si usa l'operatore '&' (detto ""ampersand"" o ""e commerciale"").","Per ottenere l'indirizzo di memoria di una variabile si usa l'operatore '&' (detto ""ampersand"" o ""e commerciale"").","To obtain the memory address of a variable, use the '&' operator (called ""ampersand"" or ""ampersand"").",truefalse,truefalse,"[""true"", ""false""]","true
+false","true
+false",18,17,"0,9444",18,1,Remember,Remember,Remember,Remember,Remember
+perché l’uso di una,perché l’uso di una,Perché l’uso di una sentinella semplifica alcune operazioni sulla lista doppia?,Perché l’uso di una sentinella semplifica alcune operazioni sulla lista doppia?,1,,multichoice,Perché l’uso di una sentinella semplifica alcune operazioni sulla lista doppia?,Perché l’uso di una sentinella semplifica alcune operazioni sulla lista doppia?,Why does using a sentinel simplify some operations on the double list?,multichoice,,,,,18,13,"0,7222",18,1,Remember,Understand,Understand,Understand,Understand
+qual è il principale,qual è il principale,Qual è il principale vantaggio dell’aggiunta del campo tail nella struttura di...,Qual è il principale vantaggio dell’aggiunta del campo tail nella struttura di una lista doppia?,1,,multichoice,Qual è il principale vantaggio dell’aggiunta del campo tail nella struttura di una lista doppia?,Qual è il principale vantaggio dell’aggiunta del campo tail nella struttura di una lista doppia?,What is the main advantage of adding the tail field to the structure of a double list?,multichoice,,,,,13,12,"0,9231",13,1,Remember,Understand,Understand,Remember,Understand
+qual è affermazione è,qual è affermazione è,Quale affermazione è vera in merito alla cancellazione di un nodo di cui si...,Quale affermazione è vera in merito alla cancellazione di un nodo di cui si conosce l’indirizzo in...,1,,multichoice,Quale affermazione è vera in merito alla cancellazione di un nodo di cui si conosce l’indirizzo in una lista doppia?,Quale affermazione è vera in merito alla cancellazione di un nodo di cui si conosce l’indirizzo in una lista doppia?,Which statement is true about deleting a node whose address is known in a double-entry list?,multichoice,,,,,21,15,"0,7143",21,1,Understand,Understand,Understand,Remember,Understand
+qual è componente della,qual è componente della,Quale componente della macchina di Von Neumann contiene l'unità...,Quale componente della macchina di Von Neumann contiene l'unità aritmetico-logica?,1,,multichoice,Quale componente della macchina di Von Neumann contiene l'unità aritmetico-logica?,Quale componente della macchina di Von Neumann contiene l'unità aritmetico-logica?,Which component of the von Neumann machine contains the arithmetic-logical unit?,multichoice,,,,,74,67,"0,9178",74,1,Remember,Remember,Remember,Remember,Remember
+qual è unità della,qual è unità della,Quale unità della macchina di Von Neumann esegue le istruzioni?,Quale unità della macchina di Von Neumann esegue le istruzioni?,1,multichoice,multichoice,Quale unità della macchina di Von Neumann esegue le istruzioni?,Quale unità della macchina di Von Neumann esegue le istruzioni?,Which unit of the von Neumann machine carries out the instructions?,multichoice,multichoice,"[""Memoria centrale"", ""Processore"", ""Memoria Secondaria"", ""Interfacce di I/O"", ""Bus""]","Memoria centrale
+Processore
+Memoria Secondaria
+Interfacce di I/O
+Bus","Main Memory
+Processor
+Secondary Memory
+I/O Interfaces
+Bus",98,89,"0,9175",97,1,Remember,Remember,Remember,Remember,Remember
+quali delle seguenti espressioni,quali delle seguenti espressioni,Quali delle seguenti espressioni del linguaggio C hanno valore true (ovvero 1)?,Quali delle seguenti espressioni del linguaggio C hanno valore true (ovvero 1)?,1,multichoice,multichoice,Quali delle seguenti espressioni del linguaggio C hanno valore true (ovvero 1)?,Quali delle seguenti espressioni del linguaggio C hanno valore true (ovvero 1)?,Which of the following C language expressions have the value true (i.e. 1)?,multichoice,multichoice,"[""-1/2 >= 0"", ""1+1/2 ==1"", ""2 != 7/3"", ""5.5 > 5""]","-1/2 >= 0
+1+1/2 ==1
+2 != 7/3
+5.5 > 5","-1/2 >= 0
+1+1/2 ==1
+2 != 7/3
+5.5 > 5",78,42,"0,5455",77,1,Understand,Apply,Understand,Understand,Understand
+quali sono le proprieta',quali sono le proprieta',Quali sono le proprieta' che deve soddisfare un algoritmo per definirsi tale?,Quali sono le proprieta' che deve soddisfare un algoritmo per definirsi tale?,1,multichoice,multichoice,Quali sono le proprieta' che deve soddisfare un algoritmo per definirsi tale?,Quali sono le proprieta' che deve soddisfare un algoritmo per definirsi tale?,What are the properties that an algorithm must satisfy to be defined as such?,multichoice,multichoice,"[""Eseguibilita', calcolabilita', terminazione"", ""Eseguibilita', non ambiguita', finitezza"", ""Eseguibilita', calcolabilita', trattabilita'"", ""Calcolabilita', modificabilita', finitezza""]","Eseguibilita', calcolabilita', terminazione
+Eseguibilita', non ambiguita', finitezza
+Eseguibilita', calcolabilita', trattabilita'
+Calcolabilita', modificabilita', finitezza","Executability, computability, termination
+Executability, unambiguity, finiteness
+Executability, computability, tractability
+Computability, modifiability, finiteness",74,37,"0,5068",74,1,Remember,Remember,Remember,Remember,Remember
+quante moltiplicazioni di matrici,quante moltiplicazioni di matrici,Quante moltiplicazioni di matrici di dimensione n/2 x n/2 vengono effettuate...,Quante moltiplicazioni di matrici di dimensione n/2 x n/2 vengono effettuate nell'algoritmo di...,1,multichoice,multichoice,Quante moltiplicazioni di matrici di dimensione n/2 x n/2 vengono effettuate nell'algoritmo di Strassen per la moltiplicazione di due matrici quadrate?,Quante moltiplicazioni di matrici di dimensione n/2 x n/2 vengono effettuate nell'algoritmo di Strassen per la moltiplicazione di due matrici quadrate?,How many n/2 x n/2 matrix multiplications are performed in Strassen's algorithm for multiplying two square matrices?,multichoice,multichoice,"[""4"", ""6"", ""7"", ""8""]","4
+6
+7
+8","4
+6
+7
+8",34,19,"0,5588",34,1,Remember,Remember,Understand,Apply,Remember
+quante moltiplicazioni vengono eseguite,quante moltiplicazioni vengono eseguite,Quante moltiplicazioni vengono eseguite utilizzando la tecnica di Gauss per...,Quante moltiplicazioni vengono eseguite utilizzando la tecnica di Gauss per moltiplicare due numeri...,1,multichoice,multichoice,Quante moltiplicazioni vengono eseguite utilizzando la tecnica di Gauss per moltiplicare due numeri complessi?,Quante moltiplicazioni vengono eseguite utilizzando la tecnica di Gauss per moltiplicare due numeri complessi?,How many multiplications are performed using Gaussian multiplication to multiply two complex numbers?,multichoice,multichoice,"[""2"", ""3"", ""4"", ""5""]","2
+3
+4
+5","2
+3
+4
+5",72,56,"0,8116",67,1,Remember,Remember,Remember,Understand,Remember
+sia k una costante,sia k una costante,Sia k una costante e n la dimensione dell'input. Quali delle seguenti...,Sia k una costante e n la dimensione dell'input. Quali delle seguenti complessità asintotiche è la...,1,multichoice,multichoice,Sia k una costante e n la dimensione dell'input. Quali delle seguenti complessità asintotiche è la più grande?,Sia k una costante e n la dimensione dell'input. Quali delle seguenti complessità asintotiche è la più grande?,Let k be a constant and n be the input size. Which of the following asymptotic complexities is the largest?,multichoice,multichoice,"[""Θ (k n )"", ""Θ (n k )"", ""Θ (k n)"", ""Θ (n log k)""]","Θ (k n )
+Θ (n k )
+Θ (k n)
+Θ (n log k)","Θ (k n )
+Θ (n k )
+Θ (k n)
+Θ (n log k)",105,67,"0,6381",93,1,Analyze,Understand,Understand,Understand,Understand
+sia n la dimensione,sia n la dimensione,Sia n la dimensione dell'input. Quali delle seguenti complessità asintotiche è...,Sia n la dimensione dell'input. Quali delle seguenti complessità asintotiche è la più piccola?,1,multichoice,multichoice,Sia n la dimensione dell'input. Quali delle seguenti complessità asintotiche è la più piccola?,Sia n la dimensione dell'input. Quali delle seguenti complessità asintotiche è la più piccola?,Let n be the input size. Which of the following asymptotic complexities is the smallest?,multichoice,multichoice,"[""Θ (n log n)"", ""Θ (n 2 )"", ""Θ (n)"", ""Θ (log^5 n)""]","Θ (n log n)
+Θ (n 2 )
+Θ (n)
+Θ (log^5 n)","Θ (n log n)
+Θ (n 2 )
+Θ (n)
+Θ (log^5 n)",152,70,"0,473",127,1,Understand,Analyze,Understand,Apply,Understand
+siano double a =,siano double a =,Siano double a = 3.0; double b = 1.5; int c = 4; Qual è il valore...,Siano double a = 3.0; double b = 1.5; int c = 4; Qual è il valore dell'espressione (int)(a*b)/c+b?,1,multichoice,multichoice,Siano double a = 3.0; double b = 1.5; int c = 4; Qual è il valore dell'espressione (int)(a*b)/c+b?,Siano double a = 3.0; double b = 1.5; int c = 4; Qual è il valore dell'espressione (int)(a*b)/c+b?,Let double a = 3.0; double b = 1.5; int c = 4; What is the value of the expression (int)(a*b)/c+b?,multichoice,multichoice,"[""2.5"", ""2.625"", ""2"", ""2.0""]","2.5
+2.625
+2
+2.0","2.5
+2.625
+2
+2.0",36,15,"0,4412",36,1,Analyze,Apply,Apply,Apply,Apply
+siano: double c =,siano: double c =,Siano: double c = 1.5; int h = 3; double d = 9; Qual è il valore...,Siano: double c = 1.5; int h = 3; double d = 9; Qual è il valore dell'espressione d/(int)(c*h) ?,1,multichoice,multichoice,Siano: double c = 1.5; int h = 3; double d = 9; Qual è il valore dell'espressione d/(int)(c*h) ?,Siano: double c = 1.5; int h = 3; double d = 9; Qual è il valore dell'espressione d/(int)(c*h) ?,Let: double c = 1.5; int h = 3; double d = 9; What is the value of the expression d/(int)(c*h)?,multichoice,multichoice,"[""2.0"", ""2"", ""2.5"", ""2.25""]","2.0
+2
+2.5
+2.25","2.0
+2
+2.5
+2.25",37,19,"0,5278",36,1,Analyze,Apply,Apply,Apply,Apply
+siano: double f =,siano: double f =,Siano: double f = 1.5; int h = 3; double d = 9; Qual è il valore...,Siano: double f = 1.5; int h = 3; double d = 9; Qual è il valore dell'espressione d/(int)(f*h) ?,1,multichoice,multichoice,Siano: double f = 1.5; int h = 3; double d = 9; Qual è il valore dell'espressione d/(int)(f*h) ?,Siano: double f = 1.5; int h = 3; double d = 9; Qual è il valore dell'espressione d/(int)(f*h) ?,Let: double f = 1.5; int h = 3; double d = 9; What is the value of the expression d/(int)(f*h)?,multichoice,multichoice,"[""2.25"", ""27.0"", ""2.0"", ""18""]","2.25
+27.0
+2.0
+18","2.25
+27.0
+2.0
+18",36,21,"0,5833",36,1,Apply,Apply,Apply,Apply,Apply
+un parametro attuale di,un parametro attuale di,Un parametro attuale di una funzione è,Un parametro attuale di una funzione è,1,multichoice,multichoice,Un parametro attuale di una funzione è,Un parametro attuale di una funzione è,An actual parameter of a function is,multichoice,multichoice,"[""il valore restituito dalla funzione"", ""Una espressione che compare nella invocazione di una funzione ed alla quale è assegnato un valore"", ""Una variabile che compare nel prototipo di una funzione ed alla quale non è assegnato alcun valore"", ""una variabile inizializzata a zero""]","il valore restituito dalla funzione
+Una espressione che compare nella invocazione di una funzione ed alla quale è assegnato un valore
+Una variabile che compare nel prototipo di una funzione ed alla quale non è assegnato alcun valore
+una variabile inizializzata a zero","The value returned by the function
+An expression that appears in a function invocation and to which a value is assigned
+A variable that appears in a function prototype and to which no value is assigned
+A variable initialized to zero",169,86,"0,5212",168,1,Remember,Remember,Remember,Remember,Remember
+un parametro formale di,un parametro formale di,Un parametro formale di una funzione è:,Un parametro formale di una funzione è:,1,multichoice,multichoice,Un parametro formale di una funzione è:,Un parametro formale di una funzione è:,A formal parameter of a function is:,multichoice,multichoice,"[""Il valore restituito dalla funzione"", ""Una espressione che compare nella invocazione di una funzione ed alla quale è assegnato un valore"", ""Una variabile che compare nel prototipo di una funzione ed alla quale non è assegnato alcun valore"", ""Una variabile inizializzata a zero""]","Il valore restituito dalla funzione
+Una espressione che compare nella invocazione di una funzione ed alla quale è assegnato un valore
+Una variabile che compare nel prototipo di una funzione ed alla quale non è assegnato alcun valore
+Una variabile inizializzata a zero","The value returned by the function
+An expression that appears in a function invocation and to which a value is assigned
+A variable that appears in a function prototype and to which no value is assigned
+A variable initialized to zero",174,129,"0,7588",172,1,Understand,Remember,Remember,Remember,Remember
+un problema per cui,un problema per cui,"Un problema per cui esiste un algoritmo risolutivo, ma il cui costo in termini...","Un problema per cui esiste un algoritmo risolutivo, ma il cui costo in termini di spazio o di tempo...",1,multichoice,multichoice,"Un problema per cui esiste un algoritmo risolutivo, ma il cui costo in termini di spazio o di tempo non è sostenibile in pratica si dice:","Un problema per cui esiste un algoritmo risolutivo, ma il cui costo in termini di spazio o di tempo non è sostenibile in pratica si dice:","A problem for which a solution algorithm exists, but whose cost in terms of space or time is not sustainable in practice is called:",multichoice,multichoice,"[""Indecidibile"", ""Inefficiente"", ""Intrattabile"", ""Incalcolabile""]","Indecidibile
+Inefficiente
+Intrattabile
+Incalcolabile","Undecidable
+Inefficient
+Intractable
+Incalculable",76,37,"0,4868",76,1,Remember,Remember,Remember,Remember,Remember

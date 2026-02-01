@@ -1,0 +1,70 @@
+% Auto-generated metrics tables. Requires:
+% \usepackage{fontawesome5}
+% \usepackage[table]{xcolor}
+
+% === Accuracy table ===
+% Accuracy table (overall + per Bloom level)
+\begin{table}[ht]
+\centering
+\resizebox{\textwidth}{!}{
+\begin{tabular}{lrrrrr}
+\hline
+Category & \textbf{Overall (\%)} & Remember (\%) & Understand (\%) & Apply (\%) & Analyze (\%) \\
+\hline
+\rowcolor{green!20}
+\faUser~Human 1 & $90.7 \pm 0.0\%$ & $100.0 \pm 0.0\%$ & $84.2 \pm 0.0\%$ & $94.4 \pm 0.0\%$ & $50.0 \pm 0.0\%$ \\
+\rowcolor{green!20}
+\faUser~Human 3 & $82.7 \pm 0.0\%$ & $96.9 \pm 0.0\%$ & $68.4 \pm 0.0\%$ & $100.0 \pm 0.0\%$ & $0.0 \pm 0.0\%$ \\
+\rowcolor{red!20}
+\faRobot~Anthropic Claude-Opus-4.5 & $78.1 \pm 0.7\%$ & $96.2 \pm 1.4\%$ & $35.8 \pm 2.4\%$ & $96.7 \pm 3.0\%$ & $60.0 \pm 9.1\%$ \\
+\rowcolor{red!20}
+\faRobot~X-Ai Grok-4.1-Fast & $77.9 \pm 2.6\%$ & $91.2 \pm 4.1\%$ & $35.8 \pm 5.8\%$ & $100.0 \pm 0.0\%$ & $73.3 \pm 9.1\%$ \\
+\rowcolor{red!20}
+\faRobot~Openai Gpt-5.2 & $76.8 \pm 2.2\%$ & $88.8 \pm 3.6\%$ & $47.4 \pm 5.3\%$ & $95.6 \pm 4.6\%$ & $50.0 \pm 11.8\%$ \\
+\rowcolor{red!20}
+\faRobot~Google Gemini-2.5-Flash & $76.5 \pm 2.6\%$ & $78.8 \pm 4.6\%$ & $55.8 \pm 4.7\%$ & $94.4 \pm 0.0\%$ & $76.7 \pm 9.1\%$ \\
+\rowcolor{red!20}
+\faRobot~X-Ai Grok-Code-Fast-1 & $74.9 \pm 1.1\%$ & $88.1 \pm 1.4\%$ & $33.7 \pm 8.0\%$ & $100.0 \pm 0.0\%$ & $60.0 \pm 19.0\%$ \\
+\rowcolor{red!20}
+\faRobot~Anthropic Claude-Haiku-4.5 & $74.4 \pm 1.7\%$ & $83.1 \pm 1.7\%$ & $49.5 \pm 4.7\%$ & $91.1 \pm 5.0\%$ & $56.7 \pm 9.1\%$ \\
+\rowcolor{red!20}
+\faRobot~Z-Ai Glm-4.7 & $73.9 \pm 0.7\%$ & $85.0 \pm 1.4\%$ & $43.2 \pm 2.4\%$ & $97.8 \pm 3.0\%$ & $40.0 \pm 14.9\%$ \\
+\rowcolor{blue!15}
+\faProjectDiagram~Council (qwen3-8b) & $73.6 \pm 2.6\%$ & $93.1 \pm 2.6\%$ & $16.8 \pm 9.4\%$ & $98.9 \pm 2.5\%$ & $73.3 \pm 9.1\%$ \\
+\rowcolor{blue!15}
+\faProjectDiagram~Council (phi4-14b) & $73.3 \pm 1.6\%$ & $90.6 \pm 3.8\%$ & $22.1 \pm 7.8\%$ & $96.7 \pm 3.0\%$ & $73.3 \pm 25.3\%$ \\
+\rowcolor{blue!15}
+\faProjectDiagram~Council (gpt-oss-20b) & $73.1 \pm 2.0\%$ & $93.1 \pm 2.6\%$ & $17.9 \pm 4.7\%$ & $97.8 \pm 3.0\%$ & $66.7 \pm 0.0\%$ \\
+\rowcolor{blue!15}
+\faRobot~qwen3-8b & $72.8 \pm 1.5\%$ & $91.9 \pm 1.7\%$ & $12.6 \pm 4.7\%$ & $98.9 \pm 2.5\%$ & $83.3 \pm 20.4\%$ \\
+\rowcolor{blue!15}
+\faProjectDiagram~Council (deepseek-r1-8b) & $72.8 \pm 1.2\%$ & $92.5 \pm 1.7\%$ & $15.8 \pm 3.7\%$ & $97.8 \pm 3.0\%$ & $73.3 \pm 9.1\%$ \\
+\rowcolor{red!20}
+\faRobot~Openai Gpt-Oss-120B & $72.3 \pm 2.6\%$ & $92.5 \pm 3.6\%$ & $21.1 \pm 3.7\%$ & $98.9 \pm 2.5\%$ & $46.7 \pm 13.9\%$ \\
+\rowcolor{red!20}
+\faRobot~Google Gemini-2.5-Pro & $71.7 \pm 3.8\%$ & $88.1 \pm 4.1\%$ & $17.9 \pm 6.0\%$ & $97.8 \pm 5.0\%$ & $76.7 \pm 14.9\%$ \\
+\rowcolor{red!20}
+\faRobot~Openai Gpt-5-Mini & $71.5 \pm 1.2\%$ & $94.4 \pm 2.6\%$ & $16.8 \pm 4.4\%$ & $100.0 \pm 0.0\%$ & $36.7 \pm 7.5\%$ \\
+\rowcolor{red!20}
+\faRobot~Anthropic Claude-Sonnet-4.5 & $70.9 \pm 0.6\%$ & $86.9 \pm 1.4\%$ & $29.5 \pm 2.9\%$ & $85.6 \pm 3.0\%$ & $73.3 \pm 14.9\%$ \\
+\rowcolor{green!20}
+\faUser~Human 2 & $69.3 \pm 0.0\%$ & $78.1 \pm 0.0\%$ & $52.6 \pm 0.0\%$ & $77.8 \pm 0.0\%$ & $50.0 \pm 0.0\%$ \\
+\rowcolor{red!20}
+\faRobot~Deepseek Deepseek-V3.2 & $69.1 \pm 3.5\%$ & $89.4 \pm 2.8\%$ & $20.0 \pm 6.9\%$ & $88.9 \pm 6.8\%$ & $56.7 \pm 19.0\%$ \\
+\rowcolor{green!20}
+\faUser~Human 4 & $68.0 \pm 0.0\%$ & $90.6 \pm 0.0\%$ & $47.4 \pm 0.0\%$ & $72.2 \pm 0.0\%$ & $0.0 \pm 0.0\%$ \\
+\rowcolor{red!20}
+\faRobot~Openai Gpt-5-Nano & $66.4 \pm 1.1\%$ & $89.4 \pm 1.7\%$ & $14.7 \pm 2.4\%$ & $78.9 \pm 4.6\%$ & $70.0 \pm 7.5\%$ \\
+\rowcolor{blue!15}
+\faRobot~gpt-oss-20b & $66.1 \pm 3.6\%$ & $91.2 \pm 2.6\%$ & $24.2 \pm 9.6\%$ & $75.6 \pm 8.4\%$ & $36.7 \pm 13.9\%$ \\
+\rowcolor{blue!15}
+\faRobot~deepseek-r1-8b & $65.9 \pm 2.6\%$ & $89.4 \pm 5.2\%$ & $9.5 \pm 4.4\%$ & $85.6 \pm 6.3\%$ & $60.0 \pm 19.0\%$ \\
+\rowcolor{blue!15}
+\faRobot~phi4-14b & $58.9 \pm 4.0\%$ & $63.1 \pm 6.8\%$ & $30.5 \pm 7.8\%$ & $94.4 \pm 5.6\%$ & $20.0 \pm 7.5\%$ \\
+\hline
+\end{tabular}
+}
+\caption{Accuracy (overall and per Bloom level) for human evaluators, individual LLMs, and council variants. Legend: green = Human; blue = Council / experiment LLM; red = Bloom tagging (API LLMs).}
+\label{tab:table1}
+\end{table}
+
